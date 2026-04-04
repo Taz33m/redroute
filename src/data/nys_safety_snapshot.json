@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-04-04T08:41:07.560Z",
+  "sourceWindow": {
+    "crashStartDate": "2023-04-04",
+    "crashEndDate": "2026-04-04T08:41:06.508Z",
+    "latestAadtYear": 2019,
+    "disruptionStartDate": "2023-04-04T04:00:00.000",
+    "disruptionEndDate": "2026-04-04T08:41:06.508"
+  },
+  "corridors": [
+    {
+      "id": "hoosick",
+      "label": "Hoosick Street corridor",
+      "patterns": [
+        "hoosick",
+        "ny 7",
+        "route 7",
+        "i787 at hoosick"
+      ],
+      "centroid": [
+        -73.6738,
+        42.7347
+      ],
+      "crashScore": 16.8,
+      "trafficScore": 18,
+      "disruptionScore": 10,
+      "combinedScore": 44.8,
+      "severity": "high",
+      "crashSource": "marker",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": 11,
+      "trafficRawValue": 11225.8,
+      "disruptionRawCount": 61,
+      "topEventTypes": [
+        "crash",
+        "disabled vehicle",
+        "street sweeping"
+      ],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 11,226 vehicles per day on matched Troy segments.",
+        "DMV case data mapped 11 pedestrian or bicyclist route-marker incidents in the current crash window.",
+        "Historical 511 events matched 61 Troy-area disruptions on this corridor, led by crash, disabled vehicle, street sweeping."
+      ]
+    },
+    {
+      "id": "congress",
+      "label": "Congress Street corridor",
+      "patterns": [
+        "congress",
+        "ny 2",
+        "route 2"
+      ],
+      "centroid": [
+        -73.6847,
+        42.7312
+      ],
+      "crashScore": 4.6,
+      "trafficScore": 14.4,
+      "disruptionScore": 1,
+      "combinedScore": 20,
+      "severity": "moderate",
+      "crashSource": "marker",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": 3,
+      "trafficRawValue": 9008.4,
+      "disruptionRawCount": 10,
+      "topEventTypes": [
+        "mowing",
+        "roadwork",
+        "bridge inspection"
+      ],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 9,008 vehicles per day on matched Troy segments.",
+        "DMV case data mapped 3 pedestrian or bicyclist route-marker incidents in the current crash window.",
+        "Historical 511 events matched 10 Troy-area disruptions on this corridor, led by mowing, roadwork, bridge inspection."
+      ]
+    },
+    {
+      "id": "riverfront",
+      "label": "Riverfront / 3rd Street corridor",
+      "patterns": [
+        "river st",
+        "3rd st",
+        "4th st",
+        "fulton"
+      ],
+      "centroid": [
+        -73.6894,
+        42.7339
+      ],
+      "crashScore": 16.8,
+      "trafficScore": 6.7,
+      "disruptionScore": 0.1,
+      "combinedScore": 23.6,
+      "severity": "high",
+      "crashSource": "marker",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": 11,
+      "trafficRawValue": 4201.3,
+      "disruptionRawCount": 1,
+      "topEventTypes": [
+        "deck work"
+      ],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 4,201 vehicles per day on matched Troy segments.",
+        "DMV case data mapped 11 pedestrian or bicyclist route-marker incidents in the current crash window.",
+        "Historical 511 events matched 1 Troy-area disruptions on this corridor, led by deck work."
+      ]
+    },
+    {
+      "id": "federal",
+      "label": "Federal Street corridor",
+      "patterns": [
+        "federal"
+      ],
+      "centroid": [
+        -73.6874,
+        42.7343
+      ],
+      "crashScore": 5,
+      "trafficScore": 11.4,
+      "disruptionScore": 0.2,
+      "combinedScore": 16.6,
+      "severity": "moderate",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 7137.2,
+      "disruptionRawCount": 3,
+      "topEventTypes": [
+        "bridge inspection"
+      ],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 7,137 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "Historical 511 events matched 3 Troy-area disruptions on this corridor, led by bridge inspection."
+      ]
+    },
+    {
+      "id": "burdett",
+      "label": "Burdett Avenue corridor",
+      "patterns": [
+        "burdett",
+        "burden ave"
+      ],
+      "centroid": [
+        -73.6721,
+        42.7342
+      ],
+      "crashScore": 5,
+      "trafficScore": 9.8,
+      "disruptionScore": 0,
+      "combinedScore": 14.8,
+      "severity": "moderate",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 6091.4,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 6,091 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    },
+    {
+      "id": "15th",
+      "label": "15th Street corridor",
+      "patterns": [
+        "15th st"
+      ],
+      "centroid": [
+        -73.6738,
+        42.7336
+      ],
+      "crashScore": 4,
+      "trafficScore": 16.2,
+      "disruptionScore": 0,
+      "combinedScore": 20.2,
+      "severity": "moderate",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 10103.5,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 10,104 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    },
+    {
+      "id": "college",
+      "label": "College Avenue corridor",
+      "patterns": [
+        "college ave"
+      ],
+      "centroid": [
+        -73.6771,
+        42.7289
+      ],
+      "crashScore": 3,
+      "trafficScore": 6,
+      "disruptionScore": 0,
+      "combinedScore": 9,
+      "severity": "low",
+      "crashSource": "fallback",
+      "trafficSource": "fallback",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": null,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "Traffic score fell back to the RedRoute corridor prior because no direct Troy AADT segment matched this corridor.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    },
+    {
+      "id": "peoples",
+      "label": "Peoples Avenue corridor",
+      "patterns": [
+        "peoples"
+      ],
+      "centroid": [
+        -73.6744,
+        42.7316
+      ],
+      "crashScore": 3,
+      "trafficScore": 9.1,
+      "disruptionScore": 0,
+      "combinedScore": 12.1,
+      "severity": "moderate",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 5651.4,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 5,651 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    },
+    {
+      "id": "sage",
+      "label": "Sage Avenue corridor",
+      "patterns": [
+        "sage"
+      ],
+      "centroid": [
+        -73.6784,
+        42.7306
+      ],
+      "crashScore": 2.5,
+      "trafficScore": 4,
+      "disruptionScore": 0,
+      "combinedScore": 6.5,
+      "severity": "low",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 2483.8,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 2,484 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    },
+    {
+      "id": "8th",
+      "label": "8th Street corridor",
+      "patterns": [
+        "8th st"
+      ],
+      "centroid": [
+        -73.6806,
+        42.7311
+      ],
+      "crashScore": 2.5,
+      "trafficScore": 9.6,
+      "disruptionScore": 0,
+      "combinedScore": 12.1,
+      "severity": "moderate",
+      "crashSource": "fallback",
+      "trafficSource": "aadt",
+      "disruptionSource": "511-history",
+      "crashRawCount": null,
+      "trafficRawValue": 6012.3,
+      "disruptionRawCount": 0,
+      "topEventTypes": [],
+      "notes": [
+        "NYSDOT AADT 2019 weighted average is about 6,012 vehicles per day on matched Troy segments.",
+        "Crash score fell back to the RedRoute corridor prior because DMV crash data is too coarse on this local corridor.",
+        "No historical 511 disruptions were matched to this corridor in the current event window."
+      ]
+    }
+  ]
+}

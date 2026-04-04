@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-04-04T10:56:19.896Z",
+  "source": "NY Open Data 4z7z-cyam via fjfd-5dtd sidewalks and hmbc-hni2 curb ramps",
+  "corridors": [
+    {
+      "id": "hoosick",
+      "label": "Hoosick Street corridor",
+      "sidewalkPresent": true,
+      "curbRampPresent": true,
+      "featureCount": 265,
+      "coverageSource": "nysdot-state-owned-highways",
+      "notes": [
+        "Confirmed sidewalk coverage on NY142 / NY22 along Grange Rd / Church St near Hoosick Street corridor.",
+        "Confirmed curb-ramp coverage on NY7 along Hoosick St / Hoosick Rd near Hoosick Street corridor."
+      ]
+    },
+    {
+      "id": "congress",
+      "label": "Congress Street corridor",
+      "sidewalkPresent": true,
+      "curbRampPresent": true,
+      "featureCount": 39,
+      "coverageSource": "nysdot-state-owned-highways",
+      "notes": [
+        "Confirmed sidewalk coverage on NY2 along Ferry St near Congress Street corridor.",
+        "Confirmed curb-ramp coverage on NY2 along Ferry St near Congress Street corridor."
+      ]
+    },
+    {
+      "id": "riverfront",
+      "label": "Riverfront / 3rd Street corridor",
+      "sidewalkPresent": true,
+      "curbRampPresent": true,
+      "featureCount": 79,
+      "coverageSource": "nysdot-state-owned-highways",
+      "notes": [
+        "Confirmed sidewalk coverage on NY22 / NY2 along River St / Ferry St near Riverfront / 3rd Street corridor.",
+        "Confirmed curb-ramp coverage on NY22 / US4 along River St / Troy Rd near Riverfront / 3rd Street corridor."
+      ]
+    },
+    {
+      "id": "federal",
+      "label": "Federal Street corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    },
+    {
+      "id": "burdett",
+      "label": "Burdett Avenue corridor",
+      "sidewalkPresent": true,
+      "curbRampPresent": false,
+      "featureCount": 7,
+      "coverageSource": "nysdot-state-owned-highways",
+      "notes": [
+        "Confirmed sidewalk coverage on NY378 along Burden Ave near Burdett Avenue corridor."
+      ]
+    },
+    {
+      "id": "15th",
+      "label": "15th Street corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    },
+    {
+      "id": "college",
+      "label": "College Avenue corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    },
+    {
+      "id": "peoples",
+      "label": "Peoples Avenue corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    },
+    {
+      "id": "sage",
+      "label": "Sage Avenue corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    },
+    {
+      "id": "8th",
+      "label": "8th Street corridor",
+      "sidewalkPresent": false,
+      "curbRampPresent": false,
+      "featureCount": 0,
+      "coverageSource": "none",
+      "notes": []
+    }
+  ]
+}
